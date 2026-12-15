@@ -1,0 +1,4 @@
+[routes]
+health = "/healthz"
+charge = "/v1/payments/charge"
+refund = "/v1/payments/refund"
