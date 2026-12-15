@@ -1,0 +1,6 @@
+[service]
+name = "replace-with-service-name"
+port = 8000
+log_level = "INFO"
+health_path = "/healthz"
+timeout_seconds = 15
